@@ -90,6 +90,13 @@ claremei.com.br
 farmers in Brazil plan their cultivation season, organize operational cash
 flow, connect with suppliers, and get access to production best practices.
 
+**OkeyDoc** — document collection on autopilot for small and mid-sized
+Brazilian businesses (accounting, real estate, law, credit, HR, clinics and
+similar). Clients upload through a WhatsApp link with no account or password,
+AI checks each file on arrival, and automated reminders chase whatever is
+still missing, with everything tracked in one dashboard. Product site:
+okeydoc.com.br
+
 **Acelera Favela** (Project Manager, Sep 2022–present) — a social project
 focused on getting underserved youth from Brazilian favelas into undergraduate
 programs and the formal job market, reducing criminality rates and generating
